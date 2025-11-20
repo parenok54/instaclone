@@ -1,0 +1,11 @@
+node_modules
+.next
+out
+dist
+.env
+.env.*
+.DS_Store
+.idea
+.vscode
+coverage
+.dump
